@@ -1,0 +1,29 @@
+@page {
+ size:A4; margin:24mm 22mm 22mm;
+ @top-left {content:"ECHO-24    /    RESEARCH REPORT";color:#166460;font: bold 8pt "DejaVu Sans";letter-spacing:1pt}
+ @top-right {content:"0.6    /    DEC 2026";color:#576773;font:8pt "DejaVu Sans"}
+ @bottom-right {content:counter(page);font:9pt "DejaVu Sans";color:#166460}
+}
+@page:first { @top-left {content:none} @top-right {content:none} }
+body {margin:0;color:#172e42;font:11pt/1.53 "DejaVu Serif"}
+h1,h2,.author,.date,.abstract-title,figcaption,table,.subtitle {font-family:"DejaVu Sans"}
+h1 {break-before:page;border-top:3pt solid #14756d;padding-top:7mm;font-size:21pt;line-height:1.16;letter-spacing:-.6pt;margin:0 0 7mm}
+h1.title{break-before:auto;font-size:44pt;margin-top:8mm;padding-top:12mm}
+.subtitle {font-size:12pt;color:#405361}
+.subtitle strong {font-size:17pt;color:#126761}
+.author,.date{font-size:10pt;margin:1mm 0}
+.abstract {border-top:1pt solid #abc8cb;margin-top:11mm;padding-top:5mm;font-size:10.4pt}
+.abstract-title{font-weight:bold;text-transform:uppercase;letter-spacing:1pt;color:#11635c}
+h2{font-size:13pt;margin:6mm 0 2mm;color:#11635c}
+p{margin:0 0 3.5mm}
+code,a{overflow-wrap:anywhere;font-size:9.5pt;color:#15556c}
+table{width:100%;border-collapse:collapse;font-size:8.25pt;line-height:1.32;margin:5mm 0}
+th,td{padding:1.6mm 1.1mm;text-align:left;border-bottom:.5pt solid #bad2d3}
+th{background:#173449;color:white;vertical-align:bottom}
+tbody tr:nth-child(even){background:#edf5f4}
+figure{margin:4mm 0;break-inside:avoid}
+img{width:100%}
+figcaption{font-size:8.5pt;color:#405361}
+blockquote{border-left:3pt solid #c87841;padding:3mm 5mm;background:#f6f3ed;margin:6mm 0}
+blockquote p{margin:0}
+#activity-during-shared-time ~ figure img[src="timing.png"] {width:90%;display:block;margin:auto}

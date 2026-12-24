@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+paper/paper.*
+.env*
+*.pcap*
+*.jsonl
+*.zip
+*.gz
+runs/
+blind/
+sheets/
+key.json
